@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Slider Ngân Hà - HTML Hidden</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="slider-wrapper">
+      <input type="radio" name="galaxy-slider" id="btn-1" checked />
+      <input type="radio" name="galaxy-slider" id="btn-2" />
+      <input type="radio" name="galaxy-slider" id="btn-3" />
+
+      <div class="slides-container">
+        <div class="slide-item" id="slide1">
+          <img src="./asset/pexels-pixabay-268533.jpg" alt="Galaxy 1" />
+          <div class="overlay-content">
+            <h1>Hình ảnh bầu trời ban đêm</h1>
+            <p>
+              Đây là một hình ảnh bầu trời được chụp vào ban đêm. <br />
+              Hiệu ứng vòng tròn lửa đằng sau ngọn núi.
+            </p>
+          </div>
+          <label for="btn-3" class="nav-arrow left">&lt;</label>
+          <label for="btn-2" class="nav-arrow right">&gt;</label>
+        </div>
+
+        <div class="slide-item" id="slide2" hidden>
+          <img src="./asset/pexels-therato-1933239.jpg" alt="Galaxy 2" />
+          <div class="overlay-content">
+            <h1>Khám phá vũ trụ</h1>
+            <p>
+              Vẻ đẹp huyền ảo của các vì sao <br />
+              trong đêm tĩnh lặng.
+            </p>
+          </div>
+          <label for="btn-1" class="nav-arrow left">&lt;</label>
+          <label for="btn-3" class="nav-arrow right">&gt;</label>
+        </div>
+        
+<div class="slide-item" id="slide3" hidden>
+          <img src="./asset/pexels-alexandrep-junior-7736065.jpg" alt="Galaxy 3" />
+          <div class="overlay-content">
+            <h1>Bầu trời rực rỡ</h1>
+            <p>
+              Ánh sáng từ hàng triệu năm ánh sáng <br />
+              hội tụ lại một khung hình.
+            </p>
+          </div>
+          <label for="btn-2" class="nav-arrow left">&lt;</label>
+          <label for="btn-1" class="nav-arrow right">&gt;</label>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

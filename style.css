@@ -1,0 +1,103 @@
+/* Reset & Căn giữa */
+body {
+  margin: 0;
+  background: #050a1f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Ẩn các nút radio điều hướng */
+input[type="radio"] {
+  display: none;
+}
+
+.slider-wrapper {
+  position: relative;
+  width: 90%;
+  max-width: 1000px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 0 50px rgba(0, 0, 0, 0.5);
+}
+
+.slide-item {
+  position: relative;
+  text-align: center;
+  color: white;
+}
+
+.slide-item img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  filter: brightness(0.8);
+}
+
+/* --- LOGIC QUAN TRỌNG NHẤT --- */
+
+/* Ẩn mặc định tất cả các slide */
+.slide-item {
+  display: none;
+}
+
+/* Hiển thị slide tương ứng với Radio được chọn */
+#btn-1:checked ~ .slides-container #slide1,
+#btn-2:checked ~ .slides-container #slide2,
+#btn-3:checked ~ .slides-container #slide3 {
+  display: block !important; /* Ghi đè thuộc tính hidden */
+  animation: fadeIn 0.5s;
+}
+
+/* Hiệu ứng mờ dần khi chuyển slide */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* --- TRANG TRÍ --- */
+
+.overlay-content {
+  position: absolute;
+  bottom: 10%;
+  left: 0;
+  right: 0;
+  padding: 0 50px;
+}
+
+.overlay-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+}
+
+/* Nút bấm điều hướng (Labels) */
+.nav-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 3rem;
+  color: rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+  padding: 20px;
+  transition: 0.3s;
+  user-select: none;
+}
+
+.nav-arrow:hover {
+  color: white;
+  text-shadow: 0 0 15px rgba(255, 255, 255, 0.8);
+}
+
+.left {
+  left: 10px;
+}
+.right {
+  right: 10px;
+}
